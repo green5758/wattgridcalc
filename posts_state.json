@@ -1,6 +1,6 @@
 {
-  "last_run_date": "2026-11-29",
-  "next_index": 72,
+  "last_run_date": "2026-11-30",
+  "next_index": 75,
   "published_articles": [
     {
       "index": 0,
@@ -433,6 +433,24 @@
       "slug": "review-victron-energy-2048wh-2400w-dual-fuel-solar-hub-for-full-size-kitchen-72",
       "date": "2026-11-29",
       "title": "Victron Energy 2048Wh / 2400W Dual-Fuel Solar Hub Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
+    },
+    {
+      "index": 72,
+      "slug": "review-battle-born-2048wh-2400w-dual-fuel-solar-hub-for-full-size-kitchen-73",
+      "date": "2026-11-30",
+      "title": "Battle Born 2048Wh / 2400W Dual-Fuel Solar Hub Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
+    },
+    {
+      "index": 73,
+      "slug": "review-generac-2048wh-2400w-dual-fuel-solar-hub-for-full-size-kitchen-74",
+      "date": "2026-11-30",
+      "title": "Generac 2048Wh / 2400W Dual-Fuel Solar Hub Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
+    },
+    {
+      "index": 74,
+      "slug": "review-westinghouse-2048wh-2400w-dual-fuel-solar-hub-for-full-size-kitchen-75",
+      "date": "2026-11-30",
+      "title": "Westinghouse 2048Wh / 2400W Dual-Fuel Solar Hub Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
     }
   ]
 }
