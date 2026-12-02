@@ -1,6 +1,6 @@
 {
-  "last_run_date": "2026-12-01",
-  "next_index": 78,
+  "last_run_date": "2026-12-02",
+  "next_index": 81,
   "published_articles": [
     {
       "index": 0,
@@ -469,6 +469,24 @@
       "slug": "review-bluetti-3072wh-3000w-home-blackout-system-for-full-size-kitchen-78",
       "date": "2026-12-01",
       "title": "BLUETTI 3072Wh / 3000W Home Blackout System Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
+    },
+    {
+      "index": 78,
+      "slug": "review-anker-solix-3072wh-3000w-home-blackout-system-for-full-size-kitchen-79",
+      "date": "2026-12-02",
+      "title": "Anker SOLIX 3072Wh / 3000W Home Blackout System Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
+    },
+    {
+      "index": 79,
+      "slug": "review-litime-3072wh-3000w-home-blackout-system-for-full-size-kitchen-80",
+      "date": "2026-12-02",
+      "title": "LiTime 3072Wh / 3000W Home Blackout System Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
+    },
+    {
+      "index": 80,
+      "slug": "review-renogy-3072wh-3000w-home-blackout-system-for-full-size-kitchen-81",
+      "date": "2026-12-02",
+      "title": "Renogy 3072Wh / 3000W Home Blackout System Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
     }
   ]
 }
