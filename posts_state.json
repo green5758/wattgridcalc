@@ -1,6 +1,6 @@
 {
-  "last_run_date": "2026-12-02",
-  "next_index": 81,
+  "last_run_date": "2026-12-03",
+  "next_index": 84,
   "published_articles": [
     {
       "index": 0,
@@ -487,6 +487,24 @@
       "slug": "review-renogy-3072wh-3000w-home-blackout-system-for-full-size-kitchen-81",
       "date": "2026-12-02",
       "title": "Renogy 3072Wh / 3000W Home Blackout System Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
+    },
+    {
+      "index": 81,
+      "slug": "review-goal-zero-3072wh-3000w-home-blackout-system-for-full-size-kitchen-82",
+      "date": "2026-12-03",
+      "title": "Goal Zero 3072Wh / 3000W Home Blackout System Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
+    },
+    {
+      "index": 82,
+      "slug": "review-bougerv-3072wh-3000w-home-blackout-system-for-full-size-kitchen-83",
+      "date": "2026-12-03",
+      "title": "BougeRV 3072Wh / 3000W Home Blackout System Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
+    },
+    {
+      "index": 83,
+      "slug": "review-pecron-3072wh-3000w-home-blackout-system-for-full-size-kitchen-84",
+      "date": "2026-12-03",
+      "title": "Pecron 3072Wh / 3000W Home Blackout System Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
     }
   ]
 }
