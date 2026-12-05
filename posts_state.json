@@ -1,6 +1,6 @@
 {
-  "last_run_date": "2026-12-04",
-  "next_index": 87,
+  "last_run_date": "2026-12-05",
+  "next_index": 90,
   "published_articles": [
     {
       "index": 0,
@@ -523,6 +523,24 @@
       "slug": "review-victron-energy-3072wh-3000w-home-blackout-system-for-full-size-kitchen-87",
       "date": "2026-12-04",
       "title": "Victron Energy 3072Wh / 3000W Home Blackout System Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
+    },
+    {
+      "index": 87,
+      "slug": "review-battle-born-3072wh-3000w-home-blackout-system-for-full-size-kitchen-88",
+      "date": "2026-12-05",
+      "title": "Battle Born 3072Wh / 3000W Home Blackout System Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
+    },
+    {
+      "index": 88,
+      "slug": "review-generac-3072wh-3000w-home-blackout-system-for-full-size-kitchen-89",
+      "date": "2026-12-05",
+      "title": "Generac 3072Wh / 3000W Home Blackout System Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
+    },
+    {
+      "index": 89,
+      "slug": "review-westinghouse-3072wh-3000w-home-blackout-system-for-full-size-kitchen-90",
+      "date": "2026-12-05",
+      "title": "Westinghouse 3072Wh / 3000W Home Blackout System Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
     }
   ]
 }
