@@ -1,6 +1,6 @@
 {
-  "last_run_date": "2026-12-05",
-  "next_index": 90,
+  "last_run_date": "2026-12-06",
+  "next_index": 93,
   "published_articles": [
     {
       "index": 0,
@@ -541,6 +541,24 @@
       "slug": "review-westinghouse-3072wh-3000w-home-blackout-system-for-full-size-kitchen-90",
       "date": "2026-12-05",
       "title": "Westinghouse 3072Wh / 3000W Home Blackout System Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
+    },
+    {
+      "index": 90,
+      "slug": "review-ecoflow-3600wh-3600w-heavy-duty-transfer-station-for-full-size-kitchen-91",
+      "date": "2026-12-06",
+      "title": "EcoFlow 3600Wh / 3600W Heavy-Duty Transfer Station Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
+    },
+    {
+      "index": 91,
+      "slug": "review-jackery-3600wh-3600w-heavy-duty-transfer-station-for-full-size-kitchen-92",
+      "date": "2026-12-06",
+      "title": "Jackery 3600Wh / 3600W Heavy-Duty Transfer Station Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
+    },
+    {
+      "index": 92,
+      "slug": "review-bluetti-3600wh-3600w-heavy-duty-transfer-station-for-full-size-kitchen-93",
+      "date": "2026-12-06",
+      "title": "BLUETTI 3600Wh / 3600W Heavy-Duty Transfer Station Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
     }
   ]
 }
