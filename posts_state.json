@@ -1,6 +1,6 @@
 {
-  "last_run_date": "2026-12-10",
-  "next_index": 105,
+  "last_run_date": "2026-12-11",
+  "next_index": 108,
   "published_articles": [
     {
       "index": 0,
@@ -631,6 +631,24 @@
       "slug": "review-westinghouse-3600wh-3600w-heavy-duty-transfer-station-for-full-size-kitchen-105",
       "date": "2026-12-10",
       "title": "Westinghouse 3600Wh / 3600W Heavy-Duty Transfer Station Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
+    },
+    {
+      "index": 105,
+      "slug": "review-ecoflow-12v-100ah-1280wh-deep-cycle-lifepo4-for-full-size-kitchen-106",
+      "date": "2026-12-11",
+      "title": "EcoFlow 12V 100Ah (1280Wh) Deep Cycle LiFePO4 Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
+    },
+    {
+      "index": 106,
+      "slug": "review-jackery-12v-100ah-1280wh-deep-cycle-lifepo4-for-full-size-kitchen-107",
+      "date": "2026-12-11",
+      "title": "Jackery 12V 100Ah (1280Wh) Deep Cycle LiFePO4 Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
+    },
+    {
+      "index": 107,
+      "slug": "review-bluetti-12v-100ah-1280wh-deep-cycle-lifepo4-for-full-size-kitchen-108",
+      "date": "2026-12-11",
+      "title": "BLUETTI 12V 100Ah (1280Wh) Deep Cycle LiFePO4 Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
     }
   ]
 }
