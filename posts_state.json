@@ -1,6 +1,6 @@
 {
-  "last_run_date": "2026-12-13",
-  "next_index": 114,
+  "last_run_date": "2026-12-14",
+  "next_index": 117,
   "published_articles": [
     {
       "index": 0,
@@ -685,6 +685,24 @@
       "slug": "review-pecron-12v-100ah-1280wh-deep-cycle-lifepo4-for-full-size-kitchen-114",
       "date": "2026-12-13",
       "title": "Pecron 12V 100Ah (1280Wh) Deep Cycle LiFePO4 Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
+    },
+    {
+      "index": 114,
+      "slug": "review-apc-by-schneider-12v-100ah-1280wh-deep-cycle-lifepo4-for-full-size-kitchen-115",
+      "date": "2026-12-14",
+      "title": "APC by Schneider 12V 100Ah (1280Wh) Deep Cycle LiFePO4 Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
+    },
+    {
+      "index": 115,
+      "slug": "review-cyberpower-12v-100ah-1280wh-deep-cycle-lifepo4-for-full-size-kitchen-116",
+      "date": "2026-12-14",
+      "title": "CyberPower 12V 100Ah (1280Wh) Deep Cycle LiFePO4 Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
+    },
+    {
+      "index": 116,
+      "slug": "review-victron-energy-12v-100ah-1280wh-deep-cycle-lifepo4-for-full-size-kitchen-117",
+      "date": "2026-12-14",
+      "title": "Victron Energy 12V 100Ah (1280Wh) Deep Cycle LiFePO4 Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
     }
   ]
 }
