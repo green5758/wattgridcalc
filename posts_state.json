@@ -1,6 +1,6 @@
 {
   "last_run_date": "2026-12-16",
-  "next_index": 120,
+  "next_index": 123,
   "published_articles": [
     {
       "index": 0,
@@ -721,6 +721,24 @@
       "slug": "review-westinghouse-12v-100ah-1280wh-deep-cycle-lifepo4-for-full-size-kitchen-120",
       "date": "2026-12-16",
       "title": "Westinghouse 12V 100Ah (1280Wh) Deep Cycle LiFePO4 Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
+    },
+    {
+      "index": 120,
+      "slug": "review-ecoflow-12v-200ah-2560wh-plus-deep-cycle-bank-for-full-size-kitchen-121",
+      "date": "2026-12-16",
+      "title": "EcoFlow 12V 200Ah (2560Wh) Plus Deep Cycle Bank Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
+    },
+    {
+      "index": 121,
+      "slug": "review-jackery-12v-200ah-2560wh-plus-deep-cycle-bank-for-full-size-kitchen-122",
+      "date": "2026-12-16",
+      "title": "Jackery 12V 200Ah (2560Wh) Plus Deep Cycle Bank Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
+    },
+    {
+      "index": 122,
+      "slug": "review-bluetti-12v-200ah-2560wh-plus-deep-cycle-bank-for-full-size-kitchen-123",
+      "date": "2026-12-16",
+      "title": "BLUETTI 12V 200Ah (2560Wh) Plus Deep Cycle Bank Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
     }
   ]
 }
