@@ -1,6 +1,6 @@
 {
-  "last_run_date": "2026-12-18",
-  "next_index": 129,
+  "last_run_date": "2026-12-19",
+  "next_index": 132,
   "published_articles": [
     {
       "index": 0,
@@ -775,6 +775,24 @@
       "slug": "review-pecron-12v-200ah-2560wh-plus-deep-cycle-bank-for-full-size-kitchen-129",
       "date": "2026-12-18",
       "title": "Pecron 12V 200Ah (2560Wh) Plus Deep Cycle Bank Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
+    },
+    {
+      "index": 129,
+      "slug": "review-apc-by-schneider-12v-200ah-2560wh-plus-deep-cycle-bank-for-full-size-kitchen-130",
+      "date": "2026-12-19",
+      "title": "APC by Schneider 12V 200Ah (2560Wh) Plus Deep Cycle Bank Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
+    },
+    {
+      "index": 130,
+      "slug": "review-cyberpower-12v-200ah-2560wh-plus-deep-cycle-bank-for-full-size-kitchen-131",
+      "date": "2026-12-19",
+      "title": "CyberPower 12V 200Ah (2560Wh) Plus Deep Cycle Bank Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
+    },
+    {
+      "index": 131,
+      "slug": "review-victron-energy-12v-200ah-2560wh-plus-deep-cycle-bank-for-full-size-kitchen-132",
+      "date": "2026-12-19",
+      "title": "Victron Energy 12V 200Ah (2560Wh) Plus Deep Cycle Bank Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
     }
   ]
 }
