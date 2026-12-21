@@ -1,6 +1,6 @@
 {
-  "last_run_date": "2026-12-20",
-  "next_index": 135,
+  "last_run_date": "2026-12-21",
+  "next_index": 138,
   "published_articles": [
     {
       "index": 0,
@@ -811,6 +811,24 @@
       "slug": "review-westinghouse-12v-200ah-2560wh-plus-deep-cycle-bank-for-full-size-kitchen-135",
       "date": "2026-12-20",
       "title": "Westinghouse 12V 200Ah (2560Wh) Plus Deep Cycle Bank Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
+    },
+    {
+      "index": 135,
+      "slug": "review-ecoflow-24v-100ah-2560wh-off-grid-rack-module-for-full-size-kitchen-136",
+      "date": "2026-12-21",
+      "title": "EcoFlow 24V 100Ah (2560Wh) Off-Grid Rack Module Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
+    },
+    {
+      "index": 136,
+      "slug": "review-jackery-24v-100ah-2560wh-off-grid-rack-module-for-full-size-kitchen-137",
+      "date": "2026-12-21",
+      "title": "Jackery 24V 100Ah (2560Wh) Off-Grid Rack Module Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
+    },
+    {
+      "index": 137,
+      "slug": "review-bluetti-24v-100ah-2560wh-off-grid-rack-module-for-full-size-kitchen-138",
+      "date": "2026-12-21",
+      "title": "BLUETTI 24V 100Ah (2560Wh) Off-Grid Rack Module Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
     }
   ]
 }
