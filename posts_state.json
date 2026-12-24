@@ -1,6 +1,6 @@
 {
-  "last_run_date": "2026-12-23",
-  "next_index": 144,
+  "last_run_date": "2026-12-24",
+  "next_index": 147,
   "published_articles": [
     {
       "index": 0,
@@ -865,6 +865,24 @@
       "slug": "review-pecron-24v-100ah-2560wh-off-grid-rack-module-for-full-size-kitchen-144",
       "date": "2026-12-23",
       "title": "Pecron 24V 100Ah (2560Wh) Off-Grid Rack Module Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
+    },
+    {
+      "index": 144,
+      "slug": "review-apc-by-schneider-24v-100ah-2560wh-off-grid-rack-module-for-full-size-kitchen-145",
+      "date": "2026-12-24",
+      "title": "APC by Schneider 24V 100Ah (2560Wh) Off-Grid Rack Module Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
+    },
+    {
+      "index": 145,
+      "slug": "review-cyberpower-24v-100ah-2560wh-off-grid-rack-module-for-full-size-kitchen-146",
+      "date": "2026-12-24",
+      "title": "CyberPower 24V 100Ah (2560Wh) Off-Grid Rack Module Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
+    },
+    {
+      "index": 146,
+      "slug": "review-victron-energy-24v-100ah-2560wh-off-grid-rack-module-for-full-size-kitchen-147",
+      "date": "2026-12-24",
+      "title": "Victron Energy 24V 100Ah (2560Wh) Off-Grid Rack Module Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
     }
   ]
 }
