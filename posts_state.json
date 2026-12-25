@@ -1,6 +1,6 @@
 {
-  "last_run_date": "2026-12-24",
-  "next_index": 147,
+  "last_run_date": "2026-12-25",
+  "next_index": 150,
   "published_articles": [
     {
       "index": 0,
@@ -883,6 +883,24 @@
       "slug": "review-victron-energy-24v-100ah-2560wh-off-grid-rack-module-for-full-size-kitchen-147",
       "date": "2026-12-24",
       "title": "Victron Energy 24V 100Ah (2560Wh) Off-Grid Rack Module Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
+    },
+    {
+      "index": 147,
+      "slug": "review-battle-born-24v-100ah-2560wh-off-grid-rack-module-for-full-size-kitchen-148",
+      "date": "2026-12-25",
+      "title": "Battle Born 24V 100Ah (2560Wh) Off-Grid Rack Module Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
+    },
+    {
+      "index": 148,
+      "slug": "review-generac-24v-100ah-2560wh-off-grid-rack-module-for-full-size-kitchen-149",
+      "date": "2026-12-25",
+      "title": "Generac 24V 100Ah (2560Wh) Off-Grid Rack Module Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
+    },
+    {
+      "index": 149,
+      "slug": "review-westinghouse-24v-100ah-2560wh-off-grid-rack-module-for-full-size-kitchen-150",
+      "date": "2026-12-25",
+      "title": "Westinghouse 24V 100Ah (2560Wh) Off-Grid Rack Module Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
     }
   ]
 }
