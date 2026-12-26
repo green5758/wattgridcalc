@@ -1,6 +1,6 @@
 {
-  "last_run_date": "2026-12-25",
-  "next_index": 150,
+  "last_run_date": "2026-12-26",
+  "next_index": 153,
   "published_articles": [
     {
       "index": 0,
@@ -901,6 +901,24 @@
       "slug": "review-westinghouse-24v-100ah-2560wh-off-grid-rack-module-for-full-size-kitchen-150",
       "date": "2026-12-25",
       "title": "Westinghouse 24V 100Ah (2560Wh) Off-Grid Rack Module Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
+    },
+    {
+      "index": 150,
+      "slug": "review-ecoflow-48v-100ah-5120wh-server-rack-battery-for-full-size-kitchen-151",
+      "date": "2026-12-26",
+      "title": "EcoFlow 48V 100Ah (5120Wh) Server Rack Battery Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
+    },
+    {
+      "index": 151,
+      "slug": "review-jackery-48v-100ah-5120wh-server-rack-battery-for-full-size-kitchen-152",
+      "date": "2026-12-26",
+      "title": "Jackery 48V 100Ah (5120Wh) Server Rack Battery Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
+    },
+    {
+      "index": 152,
+      "slug": "review-bluetti-48v-100ah-5120wh-server-rack-battery-for-full-size-kitchen-153",
+      "date": "2026-12-26",
+      "title": "BLUETTI 48V 100Ah (5120Wh) Server Rack Battery Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
     }
   ]
 }
