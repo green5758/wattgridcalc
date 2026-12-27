@@ -1,6 +1,6 @@
 {
-  "last_run_date": "2026-12-26",
-  "next_index": 153,
+  "last_run_date": "2026-12-27",
+  "next_index": 156,
   "published_articles": [
     {
       "index": 0,
@@ -919,6 +919,24 @@
       "slug": "review-bluetti-48v-100ah-5120wh-server-rack-battery-for-full-size-kitchen-153",
       "date": "2026-12-26",
       "title": "BLUETTI 48V 100Ah (5120Wh) Server Rack Battery Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
+    },
+    {
+      "index": 153,
+      "slug": "review-anker-solix-48v-100ah-5120wh-server-rack-battery-for-full-size-kitchen-154",
+      "date": "2026-12-27",
+      "title": "Anker SOLIX 48V 100Ah (5120Wh) Server Rack Battery Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
+    },
+    {
+      "index": 154,
+      "slug": "review-litime-48v-100ah-5120wh-server-rack-battery-for-full-size-kitchen-155",
+      "date": "2026-12-27",
+      "title": "LiTime 48V 100Ah (5120Wh) Server Rack Battery Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
+    },
+    {
+      "index": 155,
+      "slug": "review-renogy-48v-100ah-5120wh-server-rack-battery-for-full-size-kitchen-156",
+      "date": "2026-12-27",
+      "title": "Renogy 48V 100Ah (5120Wh) Server Rack Battery Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
     }
   ]
 }
