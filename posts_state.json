@@ -1,6 +1,6 @@
 {
-  "last_run_date": "2026-12-27",
-  "next_index": 156,
+  "last_run_date": "2026-12-28",
+  "next_index": 159,
   "published_articles": [
     {
       "index": 0,
@@ -937,6 +937,24 @@
       "slug": "review-renogy-48v-100ah-5120wh-server-rack-battery-for-full-size-kitchen-156",
       "date": "2026-12-27",
       "title": "Renogy 48V 100Ah (5120Wh) Server Rack Battery Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
+    },
+    {
+      "index": 156,
+      "slug": "review-goal-zero-48v-100ah-5120wh-server-rack-battery-for-full-size-kitchen-157",
+      "date": "2026-12-28",
+      "title": "Goal Zero 48V 100Ah (5120Wh) Server Rack Battery Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
+    },
+    {
+      "index": 157,
+      "slug": "review-bougerv-48v-100ah-5120wh-server-rack-battery-for-full-size-kitchen-158",
+      "date": "2026-12-28",
+      "title": "BougeRV 48V 100Ah (5120Wh) Server Rack Battery Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
+    },
+    {
+      "index": 158,
+      "slug": "review-pecron-48v-100ah-5120wh-server-rack-battery-for-full-size-kitchen-159",
+      "date": "2026-12-28",
+      "title": "Pecron 48V 100Ah (5120Wh) Server Rack Battery Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
     }
   ]
 }
