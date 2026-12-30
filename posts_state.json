@@ -1,6 +1,6 @@
 {
-  "last_run_date": "2026-12-29",
-  "next_index": 162,
+  "last_run_date": "2026-12-30",
+  "next_index": 165,
   "published_articles": [
     {
       "index": 0,
@@ -973,6 +973,24 @@
       "slug": "review-victron-energy-48v-100ah-5120wh-server-rack-battery-for-full-size-kitchen-162",
       "date": "2026-12-29",
       "title": "Victron Energy 48V 100Ah (5120Wh) Server Rack Battery Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
+    },
+    {
+      "index": 162,
+      "slug": "review-battle-born-48v-100ah-5120wh-server-rack-battery-for-full-size-kitchen-163",
+      "date": "2026-12-30",
+      "title": "Battle Born 48V 100Ah (5120Wh) Server Rack Battery Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
+    },
+    {
+      "index": 163,
+      "slug": "review-generac-48v-100ah-5120wh-server-rack-battery-for-full-size-kitchen-164",
+      "date": "2026-12-30",
+      "title": "Generac 48V 100Ah (5120Wh) Server Rack Battery Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
+    },
+    {
+      "index": 164,
+      "slug": "review-westinghouse-48v-100ah-5120wh-server-rack-battery-for-full-size-kitchen-165",
+      "date": "2026-12-30",
+      "title": "Westinghouse 48V 100Ah (5120Wh) Server Rack Battery Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
     }
   ]
 }
