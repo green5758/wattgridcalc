@@ -1,6 +1,6 @@
 {
-  "last_run_date": "2026-12-30",
-  "next_index": 165,
+  "last_run_date": "2026-12-31",
+  "next_index": 168,
   "published_articles": [
     {
       "index": 0,
@@ -991,6 +991,24 @@
       "slug": "review-westinghouse-48v-100ah-5120wh-server-rack-battery-for-full-size-kitchen-165",
       "date": "2026-12-30",
       "title": "Westinghouse 48V 100Ah (5120Wh) Server Rack Battery Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
+    },
+    {
+      "index": 165,
+      "slug": "review-ecoflow-1500va-900w-pure-sine-wave-tower-ups-for-full-size-kitchen-166",
+      "date": "2026-12-31",
+      "title": "EcoFlow 1500VA / 900W Pure Sine Wave Tower UPS Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
+    },
+    {
+      "index": 166,
+      "slug": "review-jackery-1500va-900w-pure-sine-wave-tower-ups-for-full-size-kitchen-167",
+      "date": "2026-12-31",
+      "title": "Jackery 1500VA / 900W Pure Sine Wave Tower UPS Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
+    },
+    {
+      "index": 167,
+      "slug": "review-bluetti-1500va-900w-pure-sine-wave-tower-ups-for-full-size-kitchen-168",
+      "date": "2026-12-31",
+      "title": "BLUETTI 1500VA / 900W Pure Sine Wave Tower UPS Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
     }
   ]
 }
