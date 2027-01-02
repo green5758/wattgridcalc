@@ -1,6 +1,6 @@
 {
-  "last_run_date": "2027-01-01",
-  "next_index": 171,
+  "last_run_date": "2027-01-02",
+  "next_index": 174,
   "published_articles": [
     {
       "index": 0,
@@ -1027,6 +1027,24 @@
       "slug": "review-renogy-1500va-900w-pure-sine-wave-tower-ups-for-full-size-kitchen-171",
       "date": "2027-01-01",
       "title": "Renogy 1500VA / 900W Pure Sine Wave Tower UPS Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
+    },
+    {
+      "index": 171,
+      "slug": "review-goal-zero-1500va-900w-pure-sine-wave-tower-ups-for-full-size-kitchen-172",
+      "date": "2027-01-02",
+      "title": "Goal Zero 1500VA / 900W Pure Sine Wave Tower UPS Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
+    },
+    {
+      "index": 172,
+      "slug": "review-bougerv-1500va-900w-pure-sine-wave-tower-ups-for-full-size-kitchen-173",
+      "date": "2027-01-02",
+      "title": "BougeRV 1500VA / 900W Pure Sine Wave Tower UPS Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
+    },
+    {
+      "index": 173,
+      "slug": "review-pecron-1500va-900w-pure-sine-wave-tower-ups-for-full-size-kitchen-174",
+      "date": "2027-01-02",
+      "title": "Pecron 1500VA / 900W Pure Sine Wave Tower UPS Review: Tested for Full-Size Kitchen Refrigerator & Freezer Blackout Backup"
     }
   ]
 }
